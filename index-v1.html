@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francisca Izuchukwu | Graphic Designer</title>
+<meta name="description" content="Francisca Izuchukwu designs pitch decks, investor one-pagers and brand visuals that help founders, consultants and finance firms win trust in seconds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // set theme before paint (saved choice, else system preference)
+  (function(){try{var q=new URLSearchParams(location.search).get('theme');if(q){document.documentElement.dataset.theme=q;return}var t=localStorage.getItem('theme');if(!t){t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}document.documentElement.dataset.theme=t}catch(e){}})();
+</script>
+</head>
+<body>
+
+<!-- Ambient background: drifting glow orbs + flowing light ribbons -->
+<div class="ambient" aria-hidden="true">
+  <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
+  <svg class="ribbons" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <linearGradient id="rg" x1="0" x2="1"><stop offset="0" style="stop-color:var(--accent);stop-opacity:0"/><stop offset=".5" style="stop-color:var(--accent);stop-opacity:1"/><stop offset="1" style="stop-color:var(--gold);stop-opacity:0"/></linearGradient>
+      <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <path class="rb r1" d="M-100,620 C220,420 420,820 760,560 S1260,240 1560,420" />
+    <path class="rb r2" d="M-120,700 C260,520 520,900 860,640 S1300,330 1580,520" />
+    <path class="rb r3" d="M-80,180 C300,40 560,340 900,180 S1300,40 1560,140" />
+  </svg>
+  <div class="grain"></div>
+</div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav glass" id="top">
+  <a href="#top" class="brand">Francisca<span>.</span></a>
+  <nav class="links" id="menu">
+    <a href="#work">Work</a>
+    <a href="#decks">Presentations</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#order">Order</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch light and dark mode">
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <a href="#book" class="btn btn-primary btn-sm magnetic">Book a call</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-copy reveal">
+    <p class="eyebrow"><span class="dot"></span> Available for new projects</p>
+    <h1>Design that makes<br>people <em>say yes.</em></h1>
+    <p class="lead">I'm Francisca, a graphic designer for founders, consultants and finance firms. I turn complex ideas into pitch decks, one-pagers and brand visuals that earn trust in seconds.</p>
+    <div class="cta-row">
+      <a href="#book" class="btn btn-primary magnetic">Book a free call <i>→</i></a>
+      <a href="#order" class="btn btn-glass magnetic">Order a design</a>
+    </div>
+    <ul class="hero-proof">
+      <li><b>US · UK · Canada · France</b><span>clients served</span></li>
+      <li><b>Editable files</b><span>always yours</span></li>
+      <li><b>Problem first</b><span>then the pixels</span></li>
+    </ul>
+  </div>
+
+  <div class="hero-stage reveal" data-parallax>
+    <figure class="float-card c1 tilt"><img src="assets/work/akammak-slide.jpg" alt="Akammak investor overview slide"></figure>
+    <figure class="float-card c2 tilt">
+      <div class="browser"><div class="bar"><i></i><i></i><i></i><span>cdsfunds.com</span></div><img src="assets/work/cds-home.jpg" alt="CDS homepage redesign"></div>
+    </figure>
+    <figure class="float-card c3 tilt"><img src="assets/work/akammak-onepager.jpg" alt="Akammak investor one-pager"></figure>
+    <div class="halo"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Investor pitch decks</span><span>One-pagers & tearsheets</span><span>Brand visuals</span><span>Website redesigns</span><span>LinkedIn banners</span><span>Event & booth design</span><span>Speaker one-sheets</span><span>Carousel systems</span>
+    <span>Investor pitch decks</span><span>One-pagers & tearsheets</span><span>Brand visuals</span><span>Website redesigns</span><span>LinkedIn banners</span><span>Event & booth design</span><span>Speaker one-sheets</span><span>Carousel systems</span>
+  </div>
+</div>
+
+<!-- BEFORE / AFTER -->
+<section class="section" id="transform">
+  <div class="section-head reveal">
+    <p class="eyebrow">The difference</p>
+    <h2>Drag to see a <em>first impression</em> change.</h2>
+    <p class="sub">Every project starts with the problem that's costing a client trust, leads or money. Then I fix it.</p>
+  </div>
+  <div class="compare glass reveal" id="compare">
+    <!-- TODO: replace the 'before' block with a screenshot of the original page -->
+    <div class="compare-before">
+      <div class="before-placeholder"><b>Before</b><span>Add the original CDS homepage screenshot here (assets/work/cds-before.jpg)</span></div>
+    </div>
+    <div class="compare-after"><img src="assets/work/cds-home.jpg" alt="CDS homepage after redesign"></div>
+    <div class="compare-handle"><span>⟷</span></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+    <span class="tag tag-l">Before</span><span class="tag tag-r">After</span>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <div class="section-head reveal">
+    <p class="eyebrow">Selected work</p>
+    <h2>Real problems. <em>Real fixes.</em></h2>
+    <p class="sub">Hover a project to flip it and see the problem I solved.</p>
+  </div>
+
+  <div class="work-grid">
+    <article class="flip reveal">
+      <div class="flip-inner">
+        <div class="flip-front glass">
+          <div class="mock laptop"><div class="screen"><img src="assets/work/cds-home.jpg" alt="CDS homepage in a laptop mockup" loading="lazy"></div><div class="base"></div></div>
+          <div class="meta"><span class="cat">Website & brand refresh</span><h3>Custom Development Solutions</h3></div>
+        </div>
+        <div class="flip-back glass">
+          <span class="cat">The problem</span>
+          <p>A fundraising firm with nearly 30 years of results, but a homepage showing text where the logo should be, and proof buried below the fold.</p>
+          <span class="cat">The fix</span>
+          <p>Restored the tree logo, led with one confident promise and put the proof first: since 1996, 42 states and Canada, $2.5B+ in campaigns. Plus a matching LinkedIn banner.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="flip reveal">
+      <div class="flip-inner">
+        <div class="flip-front glass">
+          <div class="mock paper-stack"><img src="assets/work/akammak-onepager.jpg" alt="Akammak investor one-pager printed" loading="lazy"><img src="assets/work/akammak-onepager.jpg" alt="" aria-hidden="true" loading="lazy"></div>
+          <div class="meta"><span class="cat">Investor one-pager</span><h3>Akammak</h3></div>
+        </div>
+        <div class="flip-back glass">
+          <span class="cat">The problem</span>
+          <p>A new logo and a strong technical story, but investor materials still running the old look.</p>
+          <span class="cat">The fix</span>
+          <p>One page that tells the ColdWinner story in a single read: the patent, the extreme-cold use cases and Made in France manufacturing, plus a matching deck cover.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="flip reveal">
+      <div class="flip-inner">
+        <div class="flip-front glass">
+          <div class="mock poster"><div class="frame"><img src="assets/work/staver-poster.jpg" alt="Speaker endorsement poster" loading="lazy"></div><div class="wall-light"></div></div>
+          <div class="meta"><span class="cat">Speaker marketing</span><h3>Keynote endorsement poster</h3></div>
+        </div>
+        <div class="flip-back glass">
+          <span class="cat">The problem</span>
+          <p>Event planners need proof a speaker is worth booking, fast, and long bios don't get read.</p>
+          <span class="cat">The fix</span>
+          <p>A poster that leads with endorsement and outcome, built to be forwarded to a booking committee.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="flip reveal">
+      <div class="flip-inner">
+        <div class="flip-front glass">
+          <div class="mock li-card">
+            <div class="li"><img class="li-banner" src="assets/work/cds-banner.jpg" alt="CDS LinkedIn banner on a profile" loading="lazy"><div class="li-avatar">CDS</div><div class="li-body"><b>Custom Development Solutions</b><span>Capital campaigns and major gifts for nonprofits</span><i></i><i class="short"></i><div class="li-btns"><em>Follow</em><em class="ghost">Message</em></div></div></div>
+          </div>
+          <div class="meta"><span class="cat">LinkedIn banner</span><h3>CDS Fundraising Counsel</h3></div>
+        </div>
+        <div class="flip-back glass">
+          <span class="cat">The problem</span>
+          <p>Nonprofit leaders check LinkedIn before they take a call. The profile said nothing about what CDS does.</p>
+          <span class="cat">The fix</span>
+          <p>A banner that states the specialism and the proof in one glance: capital campaigns and major gifts, 42 states and Canada, since 1996.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PRESENTATIONS CAROUSEL -->
+<section class="section" id="decks">
+  <div class="section-head reveal">
+    <p class="eyebrow">Presentation design</p>
+    <h2>Swipe through a deck, <em>slide by slide.</em></h2>
+    <p class="sub">Nova Form Labs: a sustainability story told in a calm, premium system. Swipe, use the arrows, or tap a slide for full screen.</p>
+  </div>
+  <div class="deck glass reveal" data-carousel>
+    <div class="deck-screen">
+      <div class="slides">
+        <figure class="slide"><img src="assets/work/nova-6.jpg" alt="Nova Form Labs slide 1" loading="lazy"></figure>
+        <figure class="slide"><img src="assets/work/nova-7.jpg" alt="Nova Form Labs slide 2" loading="lazy"></figure>
+        <figure class="slide"><img src="assets/work/nova-8.jpg" alt="Nova Form Labs slide 3" loading="lazy"></figure>
+        <figure class="slide"><img src="assets/work/nova-9.jpg" alt="Nova Form Labs slide 4" loading="lazy"></figure>
+      </div>
+      <button class="nav-arrow prev" aria-label="Previous slide">‹</button>
+      <button class="nav-arrow next" aria-label="Next slide">›</button>
+    </div>
+    <div class="deck-foot"><span class="count">01 / 04</span><div class="dots"></div></div>
+  </div>
+
+  <div class="deck glass reveal" data-carousel>
+    <div class="deck-screen">
+      <div class="slides">
+        <figure class="slide"><img src="assets/work/akammak-slide.jpg" alt="Akammak investor overview slide" loading="lazy"></figure>
+        <figure class="slide"><img src="assets/work/cds-banner.jpg" alt="CDS LinkedIn banner" loading="lazy" class="contain"></figure>
+      </div>
+      <button class="nav-arrow prev" aria-label="Previous slide">‹</button>
+      <button class="nav-arrow next" aria-label="Next slide">›</button>
+    </div>
+    <div class="deck-foot"><span class="count">01 / 02</span><div class="dots"></div></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-head reveal">
+    <p class="eyebrow">Services</p>
+    <h2>Pieces that do <em>the selling</em> for you.</h2>
+  </div>
+  <div class="services">
+    <div class="svc glass reveal tilt"><span class="ico">◆</span><h3>Pitch decks</h3><p>Investor and sales decks with one clear story, from the problem to the ask. Plus a 5-minute version and speaker notes.</p><a href="#order" class="link">Order →</a></div>
+    <div class="svc glass reveal tilt"><span class="ico">▣</span><h3>One-pagers & tearsheets</h3><p>Your whole case on a single page, ready to send ahead of every meeting.</p><a href="#order" class="link">Order →</a></div>
+    <div class="svc glass reveal tilt"><span class="ico">✦</span><h3>Brand visuals</h3><p>LinkedIn banners, social templates and carousels that keep every post on brand.</p><a href="#order" class="link">Order →</a></div>
+    <div class="svc glass reveal tilt"><span class="ico">◎</span><h3>Website redesign</h3><p>Homepage layouts that lead with proof and a clear next step, for your developer to build.</p><a href="#order" class="link">Order →</a></div>
+    <div class="svc glass reveal tilt"><span class="ico">❖</span><h3>Event & print</h3><p>Booth banners, postcards, flyers and info sheets that start conversations.</p><a href="#order" class="link">Order →</a></div>
+    <div class="svc glass reveal tilt featured"><span class="ico">✺</span><h3>Design partner</h3><p>An ongoing monthly arrangement: your team sends content, I return finished, on-brand pieces.</p><a href="#book" class="link">Talk about it →</a></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="section-head reveal">
+    <p class="eyebrow">Process</p>
+    <h2>Words first, <em>then pixels.</em></h2>
+  </div>
+  <ol class="steps">
+    <li class="glass reveal"><span>01</span><h3>Discover</h3><p>A short call or brief: who it's for, what they must believe, and what's costing you today.</p></li>
+    <li class="glass reveal"><span>02</span><h3>Direction</h3><p>The story and structure, agreed before design starts, so nothing gets redone.</p></li>
+    <li class="glass reveal"><span>03</span><h3>Design</h3><p>A polished first version in your brand, with two rounds of refinements.</p></li>
+    <li class="glass reveal"><span>04</span><h3>Deliver</h3><p>Editable files plus PDF, ready to send, present and update yourself.</p></li>
+  </ol>
+</section>
+
+<!-- TESTIMONIALS (confirm permission with each client before publishing) -->
+<section class="section" id="words">
+  <div class="section-head reveal">
+    <p class="eyebrow">Kind words</p>
+    <h2>What clients <em>say.</em></h2>
+  </div>
+  <div class="quotes">
+    <blockquote class="glass reveal"><p>"The materials have definitely helped us present a more consistent and professional image… helping people understand what we offer and opening the door to further conversations."</p><cite><b>Tanya Hilts</b>CEO & Founder, Cloud Business Services</cite></blockquote>
+    <blockquote class="glass reveal"><p>"You have already brought value with the suggestion and the work to create the graphics."</p><cite><b>David G. Phillips</b>President, Custom Development Solutions</cite></blockquote>
+    <blockquote class="glass reveal video-slot"><div class="play">▶</div><p>Video testimonials coming soon.</p><cite><b>Your project</b>could be next</cite></blockquote>
+  </div>
+</section>
+
+<!-- BOOK A CALL -->
+<section class="section" id="book">
+  <div class="book glass reveal">
+    <div>
+      <p class="eyebrow">Book a call</p>
+      <h2>Let's talk about <em>your project.</em></h2>
+      <p class="sub">A free 20-minute call. Tell me what you're working on, and I'll tell you honestly what I'd fix first.</p>
+      <ul class="ticks"><li>No obligation</li><li>Clear quote within 24 hours</li><li>Google Meet or Zoom</li></ul>
+    </div>
+    <!-- TODO: replace CAL_LINK with your Cal.com link, e.g. francisca/discovery-call -->
+    <div class="cal-box" id="calBox" data-cal-link="CAL_LINK">
+      <div class="cal-placeholder"><span>📅</span><p>Your Cal.com calendar will appear here.</p><a class="btn btn-primary magnetic" href="mailto:izuchukwufrancisca75@gmail.com?subject=Discovery%20call">Request a time by email</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER FORM (Netlify Forms: submissions are emailed to you) -->
+<section class="section" id="order">
+  <div class="section-head reveal">
+    <p class="eyebrow">Order a design</p>
+    <h2>Tell me what you need. <em>I'll take it from here.</em></h2>
+    <p class="sub">Send your brief and I'll reply within 24 hours with a plan and a fixed price.</p>
+  </div>
+  <form class="order glass reveal" name="order" method="POST" data-netlify="true" netlify-honeypot="company_website" enctype="multipart/form-data" action="/thank-you.html">
+    <input type="hidden" name="form-name" value="order">
+    <p class="hp"><label>Leave empty <input name="company_website"></label></p>
+    <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
+    <div class="field"><label for="f-company">Company / website</label><input id="f-company" name="company"></div>
+    <div class="field"><label for="f-wa">WhatsApp (optional)</label><input id="f-wa" name="whatsapp" inputmode="tel"></div>
+    <div class="field full"><span class="label">What do you need?</span>
+      <div class="chips">
+        <label><input type="checkbox" name="service" value="Pitch deck"><span>Pitch deck</span></label>
+        <label><input type="checkbox" name="service" value="One-pager"><span>One-pager</span></label>
+        <label><input type="checkbox" name="service" value="Brand visuals"><span>Brand visuals</span></label>
+        <label><input type="checkbox" name="service" value="Website redesign"><span>Website redesign</span></label>
+        <label><input type="checkbox" name="service" value="Event & print"><span>Event & print</span></label>
+        <label><input type="checkbox" name="service" value="Something else"><span>Something else</span></label>
+      </div>
+    </div>
+    <div class="field"><label for="f-budget">Budget</label>
+      <select id="f-budget" name="budget"><option value="">Choose a range</option><option>Under $300</option><option>$300 to $1,000</option><option>$1,000 to $3,000</option><option>$3,000+</option><option>Not sure yet</option></select></div>
+    <div class="field"><label for="f-date">Deadline</label><input id="f-date" type="date" name="deadline"></div>
+    <div class="field full"><label for="f-brief">Your brief</label><textarea id="f-brief" name="brief" rows="5" required placeholder="Who is it for, what should they do after seeing it, and what's not working today?"></textarea></div>
+    <div class="field full"><label class="file"><input type="file" name="files"><span>📎 Attach files (logo, old version, content)</span></label></div>
+    <button class="btn btn-primary magnetic full" type="submit">Send my order <i>→</i></button>
+  </form>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="foot-cta glass reveal">
+    <h2>Let's create something <em>they can't ignore.</em></h2>
+    <div class="cta-row"><a href="#book" class="btn btn-primary magnetic">Book a call</a><a href="#order" class="btn btn-glass magnetic">Order a design</a></div>
+  </div>
+  <div class="socials">
+    <!-- TODO: add your WhatsApp number (digits only, with country code) -->
+    <a class="soc magnetic" href="https://wa.me/WHATSAPP_NUMBER" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+    <a class="soc magnetic" href="https://www.linkedin.com/in/francisca-izuchukwu-06ba112a6" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+    <!-- TODO: your Upwork and Fiverr profile links -->
+    <a class="soc magnetic" href="UPWORK_LINK" target="_blank" rel="noopener" aria-label="Upwork">Upwork</a>
+    <a class="soc magnetic" href="FIVERR_LINK" target="_blank" rel="noopener" aria-label="Fiverr">Fiverr</a>
+    <a class="soc magnetic" href="mailto:izuchukwufrancisca75@gmail.com" aria-label="Email">Email</a>
+  </div>
+  <p class="copy">© <span id="yr"></span> Francisca Izuchukwu · Graphic Designer</p>
+</footer>
+
+<!-- Lightbox for full-screen slides -->
+<div class="lightbox" id="lightbox" hidden><button class="lb-close" aria-label="Close">×</button><img alt=""></div>
+
+<script src="main.js"></script>
+</body>
+</html>
